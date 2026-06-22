@@ -1,0 +1,76 @@
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Poppins", sans-serif;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:#f8f9fa;
+}
+
+.hero h1{
+    animation:slideUp 1s ease;
+}
+
+.custom-btn{
+    background-color: rgb(158, 158, 158);
+    border-color: rgb(57, 54, 54);
+    color: black;
+}
+
+.custom-btn:hover{
+    background-color: #d3d3d3;
+    border-color: #d3d3d3;
+}
+
+.service-card{
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+}
+
+.service-icon{
+    font-size:3rem;
+    color:rgb(101, 101, 101);
+    margin-bottom:15px;
+}
+
+.feature-icon{
+    font-size:3rem;
+    color: rgb(101, 101, 101);
+    margin-bottom:15px;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+footer i{
+    font-size:1.3rem;
+    cursor:pointer;
+}
+
+@keyframes slideUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
